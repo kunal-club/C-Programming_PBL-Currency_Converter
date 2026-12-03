@@ -1,0 +1,8 @@
+Indian Rupee,INR,Rs,1.00
+US Dollar,USD,$,83.00
+Euro,EUR,EUR,90.20
+British Pound,GBP,GBP,105.05
+Japanese Yen,JPY,JPY,0.5533
+Australian Dollar,AUD,A$,54.60
+Canadian Dollar,CAD,C$,61.00
+UAE Dirham,AED,Dh,22.60
